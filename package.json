@@ -42,7 +42,7 @@
   ],
   "dependencies": {
     "@eslint/core": "^1.2.1",
-    "@html-eslint/eslint-plugin": "^0.69.0",
+    "@html-eslint/eslint-plugin": "^0.70.0",
     "@html-eslint/parser": "^0.69.0",
     "eslint": "^10.17.0",
     "eslint-config-xo": "^9.0.0",
