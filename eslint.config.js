@@ -110,7 +110,8 @@ export default defineConfig([
                 {
                     ignore: ['success']
                 }
-            ]
+            ],
+            'unicorn/no-null': 'warn'
         }
     },
     {
@@ -131,7 +132,8 @@ export default defineConfig([
         rules: {
             'max-lines': 'off',
             'runtime-cleanup/no-unmanaged-event-listeners': 'off',
-            'unicorn/no-non-function-verb-prefix': 'off'
+            'unicorn/no-non-function-verb-prefix': 'off',
+            'unicorn/no-null': 'off'
         }
     },
     {
